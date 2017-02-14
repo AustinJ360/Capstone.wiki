@@ -1,16 +1,32 @@
 Welcome to the Naimas Row wiki!
 ***
 
-Upload 1- 
+Upload 1 - Workload
 ***
 
-Upload 1-
+Upload 2 - Messed up 
 ***
 
-Upload 1-
+Upload 3 - Update: Messed up
+***
 
-Upload 1-
+Upload 4 - New Map Designs
+***
 
-Upload 1-
+Upload 5 - Game in Trouble!
+***
 
-Upload 1-
+Upload 6 - Menu for our game
+***
+
+Upload 7 - Animals ?
+***
+
+Upload 8 - Concept [1]
+***
+
+Upload 9 - Home of Naimas row
+***
+
+Upload 10 - 
+***
