@@ -1,4 +1,5 @@
-Welcome to the Capstone wiki!
+Welcome to the Naimas Row wiki!
+***
 Upload 1 - Workload
 ***
 
