@@ -18,10 +18,10 @@ Upload 5 - Game in Trouble! **2/7/17**
 Upload 6 - Menu for our game **2/10/17**
 ***
 
-Upload 7 - Animals ? ** 2/8/17**
+Upload 7 - Animals ? **2/8/17**
 ***
 
-Upload 8 - Concept [1] ** 2/8/17**
+Upload 8 - Concept [1] **2/8/17**
 ***
 
 Upload 9 - Concept [2], Concept[3] ,Concept[4], Concept[5], Advanced Workload **2/16/17**
