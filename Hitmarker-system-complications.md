@@ -1,0 +1,1 @@
+**Adding the hit-marker was more difficult than i imagined it to be. We added a cross-hair to the game though.**
